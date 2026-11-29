@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .containar{
+            display: grid;
+            grid-template-columns: repeat(3 ,1fr);
+            gap: 10px;
+        }
+        .iterm{
+            background-color: lightblue;
+            text-align: center;
+            padding: 20px;
+            border: 1px solid gray;
+        }
+        @media(max-width: 1000px){
+            .containar{
+                grid-template-columns: repeat(3 ,1fr);
+            }
+        }
+        @media(max-width: 768px){
+            .containar{
+                grid-template-columns: repeat(2 ,1fr);
+            }
+        }
+        @media (max-width: 480px){
+            .containar{
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="containar">
+        <div class="iterm">Iterm1</div>
+        <div class="iterm">Iterm2</div>
+        <div class="iterm">Iterm3</div>
+        <div class="iterm">Iterm4</div>
+        <div class="iterm">Iterm5</div>
+        <div class="iterm">Iterm6</div>
+        <div class="iterm">Iterm7</div>
+        <div class="iterm">Iterm8</div>
+    </div>
+
+</body>
+</html>

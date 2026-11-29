@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+.wrapper{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.content{
+    padding:15px 25px;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    background:yellowgreen;
+}
+
+.small{
+    display:none;
+}
+
+@media only screen and (max-width:768px){
+
+    .big{
+        display:none;
+    }
+
+    .small{
+        display:inline;
+    }
+
+    .content{
+        background:tomato;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="content">
+        <span class="big">I'm BIG 😱</span>
+        <span class="small">I'm SMALL 😡</span>
+    </div>
+</div>
+
+</body>
+</html>

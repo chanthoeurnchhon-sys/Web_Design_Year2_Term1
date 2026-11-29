@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.header,
+.footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.main{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    padding:10px;
+}
+
+.content,
+.sidebar{
+    background:#e5e5e5;
+    padding:20px;
+}
+
+/* Medium Screen */
+@media screen and (min-width:600px){
+
+    .main{
+        flex-direction:row;
+    }
+
+    .content,
+    .sidebar{
+        flex:1;
+    }
+
+    .header,
+    .footer{
+        padding:25px;
+        font-size:20px;
+    }
+}
+
+/* Large Screen */
+@media screen and (min-width:900px){
+
+    .content{
+        flex:3;
+    }
+
+    .sidebar{
+        flex:1;
+    }
+
+    .header,
+    .footer{
+        padding:35px;
+        font-size:24px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    Responsive Header
+</header>
+
+<div class="main">
+    <section class="content">
+        Main Content
+    </section>
+
+    <aside class="sidebar">
+        Sidebar
+    </aside>
+</div>
+
+<footer class="footer">
+    Footer
+</footer>
+
+</body>
+</html>
